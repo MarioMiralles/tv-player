@@ -43,7 +43,7 @@
     if (!m || !m.cmd) return;
     if (m.cmd === 'play') player.playVideo();
     else if (m.cmd === 'pause') player.pauseVideo();
-    else if (m.cmd === 'toggle') { if (player.getPlayerState() === 1) player.pauseVideo(); else player.playVideo(); }
+    else if (m.cmd === 'toggle') { if (player.getPlayerState() === 2) player.playVideo(); else player.pauseVideo(); }
     else if (m.cmd === 'seek') player.seekTo(Math.max(0, player.getCurrentTime() + Number(m.by || 0)), true);
     else if (m.cmd === 'mute') player.mute();
     else if (m.cmd === 'unmute') player.unMute();
